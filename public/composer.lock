@@ -8,16 +8,16 @@
     "packages": [
         {
             "name": "palasthotel/grid",
-            "version": "v3.1.1",
+            "version": "v3.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/palasthotel/grid.git",
-                "reference": "b16ff8dc9ed86d47a10dc977859a364fc9aad4c5"
+                "reference": "5baf4c669e8c26a4f816d3202cb375d71d57fdc5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/palasthotel/grid/zipball/b16ff8dc9ed86d47a10dc977859a364fc9aad4c5",
-                "reference": "b16ff8dc9ed86d47a10dc977859a364fc9aad4c5",
+                "url": "https://api.github.com/repos/palasthotel/grid/zipball/5baf4c669e8c26a4f816d3202cb375d71d57fdc5",
+                "reference": "5baf4c669e8c26a4f816d3202cb375d71d57fdc5",
                 "shasum": ""
             },
             "require": {
@@ -47,10 +47,10 @@
             ],
             "description": "Grid layout library - the base for wp-grid and drupal-grid",
             "support": {
-                "source": "https://github.com/palasthotel/grid/tree/v3.1.1",
+                "source": "https://github.com/palasthotel/grid/tree/v3.2.0",
                 "issues": "https://github.com/palasthotel/grid/issues"
             },
-            "time": "2026-10-12T15:57:33+00:00"
+            "time": "2026-11-24T11:45:22+00:00"
         },
         {
             "name": "simplepie/simplepie",
