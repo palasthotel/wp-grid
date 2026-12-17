@@ -1,5 +1,16 @@
 # Changelog
 
+## [3.0.3](https://github.com/palasthotel/wp-grid/compare/v3.0.2...v3.0.3) (2026-12-17)
+
+
+### Bug Fixes
+
+* align the grid editor with the admin menu on RTL pages ([1fc11b7](https://github.com/palasthotel/wp-grid/commit/1fc11b721a09ed3b83868f34627b418a899bc92f))
+* update the grid library to 3.3.0 ([d078360](https://github.com/palasthotel/wp-grid/commit/d07836088c05f6a27887ac61ba2ba69ac20d808d))
+* update the grid library to 3.3.0, Tested up to 7.2 ([f304e88](https://github.com/palasthotel/wp-grid/commit/f304e88f8c0e1dda3a58bf2ad30d1215ae837ce4))
+* update the grid library to 3.3.1 ([dc39778](https://github.com/palasthotel/wp-grid/commit/dc3977851324f3ec5d3623b8327587c4ba263411))
+* update the grid library to 3.3.2 ([ce2bc89](https://github.com/palasthotel/wp-grid/commit/ce2bc89bdb542baf6d2c7b1b0be982adc54e08e0))
+
 ## [3.0.2](https://github.com/palasthotel/wp-grid/compare/v3.0.1...v3.0.2) (2026-10-14)
 
 

@@ -5,7 +5,7 @@ Tags: landingpage, editor, page, containerist, grid
 Requires at least: 6.1
 Requires PHP: 8.2
 Tested up to: 7.2
-Stable tag: 3.0.2
+Stable tag: 3.0.3
 License: GPL-3.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -86,6 +86,14 @@ Grid works fine with a varnish configuration and the comet cache plugin. If you 
 2. Grid editor with Box list
 
 == Changelog ==
+
+= 3.0.3 =
+**Bug Fixes**
+* align the grid editor with the admin menu on RTL pages (1fc11b7)
+* update the grid library to 3.3.0 (d078360)
+* update the grid library to 3.3.0, Tested up to 7.2 (f304e88)
+* update the grid library to 3.3.1 (dc39778)
+* update the grid library to 3.3.2 (ce2bc89)
 
 = 3.0.2 =
 **Bug Fixes**
