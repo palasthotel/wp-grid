@@ -7,6 +7,11 @@
 	margin-left: -20px;
 	background-color: transparent;
 }
+/* in RTL the padding of #wpcontent is on the right, next to the admin menu */
+[dir="rtl"] #new-grid-wrapper{
+	margin-left: 0;
+	margin-right: -20px;
+}
 #new-grid-editor-wrapper{
 	background-color: transparent;
 }
